@@ -2,9 +2,9 @@
 const totalIcons = 11;
 const iconUrls = [];
 
-// Tạo mảng đường dẫn icon tự động: ['images/chrome_1.jpg', ..., 'images/chrome_11.jpg']
+// Tạo mảng đường dẫn icon tự động: ['images/notification-icons/chrome_1.jpg', ..., 'images/chrome_11.jpg']
 for (let i = 1; i <= totalIcons; i++) {
-  iconUrls.push(`images/chrome_${i}.jpg`);
+  iconUrls.push(`images/notification-icons/chrome_${i}.jpg`);
 }
 
 function getRandomIconUrl() {
